@@ -3,7 +3,8 @@
 <img src="https://komarev.com/ghpvc/?username=HuzaifaMohammed00&color=blue&style=flat-square" alt="Profile Views" target ="_blank"/>
 <a href="https://huzaifamohammed.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white" target ="_blank" alt="Personal Website" /></a>
 <a href="https://linkedin.com/in/your-linkedin-profile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Profile" target ="_blank"/></a>
-<a href="https://tryhackme.com/p/your-username"><img src="https://img.shields.io/badge/TryHackMe-1a2238?style=flat-square&logo=tryhackme&logoColor=red" alt="TryHackMe" target ="_blank" /></a>
+<a href="https://tryhackme.com/p/Huzoxo"><img src="https://img.shields.io/badge/TryHackMe-1a2238?style=flat-square&logo=tryhackme&logoColor=red" alt="TryHackMe" target ="_blank" /></a>
+<a href="https://learn.cylabacademy.org/users/huzoxo"><img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*M7g_jCxDEabX8aZUsSjbog.jpeg" alt="PicoCTF" target ="_blank" /></a>
 
 **Cybersecurity Analyst** | **Software Engineering Student @ SUST** | **Google Cybersecurity Certified** | **Python, SQL & Linux**
 
