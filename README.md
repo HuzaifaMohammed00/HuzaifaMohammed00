@@ -6,6 +6,7 @@
 <a href="https://tryhackme.com/p/Huzoxo"><img src="https://img.shields.io/badge/TryHackMe-1a2238?style=flat-square&logo=tryhackme&logoColor=red" alt="TryHackMe" target ="_blank" /></a>
 <a href="https://play.picoctf.org/users/Huzoxo" target="_blank"><img src="https://img.shields.io/badge/picoCTF-005596?style=flat-square&logo=picoctf&logoColor=white" alt="picoCTF" /></a>
 <a href="https://app.hackthebox.com/profile/Huzoxo" target="_blank"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" /></a>
+
 **Cybersecurity Analyst** | **Software Engineering Student @ SUST** | **Google Cybersecurity Certified** | **Python, SQL & Linux**
 
 I am a Software Engineering student at **Sudan University of Science and Technology (SUST)** and a hands-on cybersecurity practitioner based in Sudan. I build secure back-end web applications in Python and break them down in controlled lab environments to understand how vulnerabilities work under the hood and how to remediate them.
