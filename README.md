@@ -2,7 +2,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=HuzaifaMohammed00&color=blue&style=flat-square" alt="Profile Views" target ="_blank"/>
 <a href="https://huzaifamohammed.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white" target ="_blank" alt="Personal Website" /></a>
-<a href="https://linkedin.com/in/your-linkedin-profile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Profile" target ="_blank"/></a>
+<a href="https://linkedin.com/in/huzaifa-mohammed-sec><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Profile" target ="_blank"/></a>
 <a href="https://tryhackme.com/p/Huzoxo"><img src="https://img.shields.io/badge/TryHackMe-1a2238?style=flat-square&logo=tryhackme&logoColor=red" alt="TryHackMe" target ="_blank" /></a>
 <a href="https://play.picoctf.org/users/Huzoxo" target="_blank"><img src="https://img.shields.io/badge/picoCTF-005596?style=flat-square&logo=picoctf&logoColor=white" alt="picoCTF" /></a>
 <a href="https://app.hackthebox.com/users/3683763" target="_blank"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" /></a>
