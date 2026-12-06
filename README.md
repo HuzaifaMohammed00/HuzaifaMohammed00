@@ -37,7 +37,7 @@ I'm a Software Engineering student at **Sudan University of Science and Technolo
 | **[LogIn-CLI](https://github.com/HuzaifaMohammed00/LogIn-CLI)** | `Python`, `PostgreSQL`, `bcrypt` | SQL injection lab: an intentionally vulnerable login exploited with UNION-based SQL injection, then rebuilt with parameterized queries, bcrypt hashing, and `.env` secrets, and re-tested to confirm the attack fails. |
 | **[SentinelLite](https://github.com/HuzaifaMohammed00/SentinelLite)** | `Python`, `Regex`, `SQLite` | Command-line SOC tool that parses Apache/Nginx access logs and classifies web attacks such as SQL injection. In development: database storage, threat intelligence, and automated reports are planned. |
 | **[Cybersecurity-Labs](https://github.com/HuzaifaMohammed00/Cybersecurity-Labs)** | `Python`, `Wireshark`, `Sockets`, `AES` | Security lab notebook with `TryHackMe` and `picoCTF` write-ups, an encryption CLI tool, and a TCP client-server socket experiment. |
-| **[BookShelf-Manager](https://github.com/HuzaifaMohammed00/BookShelf-Manager)** | `Python`, `SQLite` | Command-line app with full CRUD operations and search by title and author. |
+| **[BookShelf-Manager](https://github.com/HuzaifaMohammed00/BookShelf-Manager)** | `Python`, `SQLite`, `OOP` | Command-line app with CRUD operations and search by title and author. Includes the original functional version and an object-oriented rewrite. |
 
 ---
 
