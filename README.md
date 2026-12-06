@@ -7,7 +7,7 @@
 <a href="https://play.picoctf.org/users/Huzoxo" target="_blank"><img src="https://img.shields.io/badge/picoCTF-005596?style=flat-square&logo=picoctf&logoColor=white" alt="picoCTF" /></a>
 <a href="https://app.hackthebox.com/users/3683763" target="_blank"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" /></a>
 
-**Cybersecurity Analyst** | **Software Engineering Student @ SUST** | **Google Cybersecurity Certified** | **Python, SQL & Linux**
+**Software Engineering Student @ SUST**  |  **Aspiring Cybersecurity Analyst**  | **Google Cybersecurity Certified** | **Python, SQL , Django & Linux**
 
 I am a Software Engineering student at **Sudan University of Science and Technology (SUST)** and a hands-on cybersecurity practitioner based in Sudan. I build secure back-end web applications in Python and break them down in controlled lab environments to understand how vulnerabilities work under the hood and how to remediate them.
 
@@ -26,10 +26,10 @@ I am a Software Engineering student at **Sudan University of Science and Technol
 
 | Domain | Technologies, Tools & Frameworks |
 | :--- | :--- |
-| **Programming & Scripting** | `Python`, `SQL`, `C++`, `Bash`, `JavaScript`, `HTML5 / CSS3` |
-| **Back-End & Databases** | `Flask`, `Django`, `SQLite`, REST APIs, `Docker`, `Git & GitHub` |
+| **Programming & Scripting** | `Python`, `SQL`, `C++`, `HTML5, CSS3 (basics), Bootstrap (basics)`|
+| **Back-End & Databases** | `Flask`, `Django`, `SQLite`,` REST APIs`, `MySQL`,`PostgreSQL `, `Git & GitHub` |
 | **Web Security & Pentesting** | `Burp Suite` (Proxy, Repeater), `OWASP Top 10` (SQLi, Broken Access Control, IDOR), `OWASP Juice Shop`, `Nmap` |
-| **SOC, SIEM & Forensics** | `Splunk Cloud`, `Wireshark`, `TShark`, `tcpdump`, `VirusTotal`, PASTA Threat Modeling, Incident Response (5 W's) |
+| **SOC, SIEM & Forensics** | `Splunk (hands-on via TryHackMe labs)`, `Wireshark`, `TShark`, `tcpdump`, `VirusTotal`, PASTA Threat Modeling, Incident Response (5 W's) |
 | **Operating Systems & Lab** | `Kali Linux` (VMware Workstation), Linux CLI & Hardening, `VS Code` |
 
 ---
@@ -65,6 +65,10 @@ I am a Software Engineering student at **Sudan University of Science and Technol
 | **Python for Everybody Specialization** | University of Michigan / Coursera | Completed (with Honors) — Data Structures, Web Scraping, SQLite, & Geodata Visualization |
 | **C++ & Computer Fundamentals** | IT Legend | Completed — Memory Addressing, Pointers, OOP, & Core Architecture |
 
+---
+## 📫 Contact
+- Email: contact@huzaifamohammed.dev
+- LinkedIn: [Huzaifa Mohammed](https://linkedin.com/in/huzaifa-mohammed-sec)
 ---
 
 ## 📊 GitHub Stats & Streaks
